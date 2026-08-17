@@ -1,0 +1,522 @@
+id: wonders-emoji-pack
+version: 1.0
+language: zh-CN
+
+metadata:
+  name: 万达信息企业表情包设计方案
+  brand: WONDERS 万达信息
+  description: 基于万达信息品牌Logo风格，生成包含Logo角标的两套企业聊天表情包
+  category: 品牌表情包
+  tags:
+    - 万达信息
+    - 企业表情包
+    - Logo融合设计
+
+brand_analysis:
+  logo_info:
+    name: WONDERS 万达信息
+    primary_colors:
+      - 深蓝色: RGB(25, 55, 155)
+      - 翠绿色: RGB(0, 155, 90)
+      - 白色: RGB(255, 255, 255)
+    
+    design_elements:
+      - 蓝绿渐变元素：象征流动、创新、科技
+      - 条纹纹理：代表速度、动感
+      - 注册商标符号：体现专业性
+    
+    brand_characteristics:
+      - 现代科技感
+      - 专业严谨
+      - 创新进取
+      - 国际范儿
+
+character_design:
+  name: 万达信息品牌代表人物
+  style: Q版动画 + 科技感元素
+  
+  appearance:
+    head_shape: 圆润可爱的头型
+    face_features:
+      - 眼睛：大而炯炯有神，带蓝绿渐变光晕
+      - 鼻子：简洁小巧
+      - 嘴巴：富有表现力的微笑曲线
+    
+    clothing:
+      - 主色：深蓝色商务装扮
+      - 领部装饰：绿色条纹元素呼应品牌
+      - 整体：科技感与职业感结合
+    
+    accessories:
+      - WONDERS Logo作为胸章或腰间配饰
+      - 可根据表情场景灵活搭配
+
+emoji_pack_A:
+  name: 日常聊天表情包
+  quantity: 20
+  style: Q版卡通 + 蓝绿配色
+  
+  detailed_specs:
+    
+    001_早上好:
+      emotion: 清爽活力
+      action: 挥手问候，展开笑容
+      expression: 眼睛弯成月牙，嘴角上扬
+      background: 简洁白色或浅蓝色
+      logo_placement: 右下角，大小占比8%
+      details: 角色可做出早间伸展的姿态
+    
+    002_哈哈哈:
+      emotion: 开心大笑
+      action: 张大嘴巴，双手举起或拍腿
+      expression: 眼睛眯成一条线，笑容灿烂
+      background: 浅绿色或米黄色
+      logo_placement: 左下角，大小占比7%
+      details: 可添加欢快的光效
+    
+    003_收到:
+      emotion: 确认接收
+      action: 竖起大拇指或敬礼手势
+      expression: 认真坚定的点头表情
+      background: 浅蓝色
+      logo_placement: 右下角，大小占比8%
+      details: 眼睛闪闪发光，表示已准备好
+    
+    004_谢谢:
+      emotion: 感谢
+      action: 双手合十或做出鞠躬姿态
+      expression: 真诚温暖的笑容
+      background: 淡粉色或白色
+      logo_placement: 中下方，大小占比6%
+      details: 可有细微的害羞脸红
+    
+    005_辛苦啦:
+      emotion: 温暖鼓励
+      action: 竖起大拇指，做出致敬手势
+      expression: 温柔欣赏的表情
+      background: 橙黄色渐变
+      logo_placement: 左下角，大小占比8%
+      details: 眼神温柔有神
+    
+    006_开心:
+      emotion: 愉悦欣喜
+      action: 双臂张开或跳跃
+      expression: 灿烂笑容，眼睛发光
+      background: 彩色渐变
+      logo_placement: 右下角，大小占比7%
+      details: 可有动感的光晕效果
+    
+    007_震惊:
+      emotion: 惊讶
+      action: 张大嘴巴，手放在脸颊
+      expression: 眼睛圆睁，张大嘴巴
+      background: 浅紫色
+      logo_placement: 左下角，大小占比8%
+      details: 眉毛上扬，呈现惊讶状
+    
+    008_无语:
+      emotion: 无奈吐槽
+      action: 翻白眼或单手托腮
+      expression: 微妙的无奈表情
+      background: 灰色或冷色调
+      logo_placement: 右下角，大小占比7%
+      details: 嘴角微微下撇
+    
+    009_生气:
+      emotion: 小生气/撒娇
+      action: 鼓起腮部或叉腰
+      expression: 嘟嘴生气或撒娇状
+      background: 浅红色
+      logo_placement: 左下角，大小占比8%
+      details: 眼神带着撒娇的感觉
+    
+    010_摸鱼中:
+      emotion: 偷懒/幽默
+      action: 靠在椅子上或做出懒散姿态
+      expression: 狡黠的眯眼笑容
+      background: 浅蓝色
+      logo_placement: 右下角，大小占比7%
+      details: 可有办公室场景元素
+    
+    011_下班啦:
+      emotion: 释放欢乐
+      action: 双臂举起，做出欢呼状
+      expression: 兴奋的笑容
+      background: 晚霞色或暖色调
+      logo_placement: 左下角，大小占比8%
+      details: 可有飘落的纸张或气球元素
+    
+    012_周末快乐:
+      emotion: 周末期待
+      action: 做出放松姿态或手舞足蹈
+      expression: 放松愉快的表情
+      background: 彩虹渐变或度假色
+      logo_placement: 右下角，大小占比7%
+      details: 眼睛闪闪发光
+    
+    013_加油:
+      emotion: 鼓励打气
+      action: 握拳加油或做出必胜手势
+      expression: 坚定鼓励的表情
+      background: 浅金黄色
+      logo_placement: 左下角，大小占比8%
+      details: 嘴角坚定向上
+    
+    014_没问题:
+      emotion: 爽快承诺
+      action: 拍胸膛或做出OK手势
+      expression: 自信满满的表情
+      background: 浅绿色
+      logo_placement: 右下角，大小占比8%
+      details: 眼神坚定有力
+    
+    015_拜拜:
+      emotion: 再见问候
+      action: 挥手告别
+      expression: 温暖的笑容
+      background: 白色或淡蓝色
+      logo_placement: 左下角，大小占比7%
+      details: 做出挥手的动作
+    
+    016_等一下:
+      emotion: 稍候提醒
+      action: 做出"等等"的手势
+      expression: 示意稍等
+      background: 浅黄色
+      logo_placement: 右下角，大小占比8%
+      details: 一只手做出停止手势
+    
+    017_好的:
+      emotion: 简洁确认
+      action: 轻微点头
+      expression: 友好的微笑确认
+      background: 白色
+      logo_placement: 左下角，大小占比6%
+      details: 简洁明了
+    
+    018_太棒了:
+      emotion: 赞美夸奖
+      action: 竖起大拇指或鼓掌
+      expression: 由衷的欣赏表情
+      background: 浅紫色或粉色
+      logo_placement: 右下角，大小占比7%
+      details: 眼睛闪闪发光
+    
+    019_睡觉:
+      emotion: 困倦想休息
+      action: 做出打呵欠或睡觉姿态
+      expression: 无力的困倦表情
+      background: 深蓝色或夜间色
+      logo_placement: 左下角，大小占比8%
+      details: 可有zzz的飘动元素
+    
+    020_吃饭:
+      emotion: 饭点提醒
+      action: 做出用筷子或拿餐具的姿态
+      expression: 期待美食的表情
+      background: 橙黄色或餐饮色
+      logo_placement: 右下角，大小占比7%
+      details: 可有食物元素
+
+emoji_pack_B:
+  name: 企业办公沟通表情包
+  quantity: 20
+  style: 专业 + 蓝绿品牌色
+  
+  detailed_specs:
+    
+    001_收到:
+      emotion: 正式确认
+      action: 敬礼或竖拇指
+      expression: 专业确认的表情
+      background: 浅蓝色
+      logo_placement: 右下角，大小占比8%
+      details: 眼神专业坚定
+    
+    002_已完成:
+      emotion: 任务完成
+      action: 做出完成✓手势
+      expression: 完成的满足表情
+      background: 浅绿色
+      logo_placement: 左下角，大小占比8%
+      details: 背景可有✓符号装饰
+    
+    003_马上处理:
+      emotion: 优先级承诺
+      action: 跑步或冲刺姿态
+      expression: 急切专业的表情
+      background: 浅橙色
+      logo_placement: 右下角，大小占比7%
+      details: 动感的身体语言
+    
+    004_请查收:
+      emotion: 资料提交
+      action: 递出文件或做出提交手势
+      expression: 期待反馈的表情
+      background: 浅蓝色
+      logo_placement: 左下角，大小占比8%
+      details: 可有文件/邮件图标
+    
+    005_请确认:
+      emotion: 征询意见
+      action: 做出思考或询问手势
+      expression: 认真等待的表情
+      background: 浅紫色
+      logo_placement: 右下角，大小占比8%
+      details: 手指轻点下巴，做思考状
+    
+    006_正在跟进:
+      emotion: 进程进行
+      action: 做出跟进或追踪手势
+      expression: 专注进行的表情
+      background: 浅绿色
+      logo_placement: 左下角，大小占比7%
+      details: 眼神专注有力
+    
+    007_开会中:
+      emotion: 当前不可用
+      action: 做出沉默或安静手势
+      expression: 专注会议的表情
+      background: 深蓝色
+      logo_placement: 右下角，大小占比8%
+      details: 可有会议室场景元素
+    
+    008_稍等一下:
+      emotion: 需要时间
+      action: 做出"等等"或"稍等"手势
+      expression: 忙碌但友好的表情
+      background: 浅黄色
+      logo_placement: 左下角，大小占比7%
+      details: 一只手做停止手势
+    
+    009_数据整理中:
+      emotion: 准备资料
+      action: 做出整理资料的姿态
+      expression: 专注投入的表情
+      background: 浅蓝色
+      logo_placement: 右下角，大小占比8%
+      details: 可有数据/表格元素
+    
+    010_加班中:
+      emotion: 超时工作
+      action: 靠在办公桌上或打哈欠
+      expression: 疲惫但坚持的表情
+      background: 夜间深蓝色
+      logo_placement: 左下角，大小占比8%
+      details: 可有夜间工作室场景
+    
+    011_今日完成:
+      emotion: 当日承诺
+      action: 做出完成或冲线手势
+      expression: 完成任务的满足感
+      background: 金黄色
+      logo_placement: 右下角，大小占比7%
+      details: 眼神闪闪发光
+    
+    012_任务安排:
+      emotion: 工作分配
+      action: 做出指挥或分配手势
+      expression: 专业领导的表情
+      background: 浅蓝色
+      logo_placement: 左下角，大小占比8%
+      details: 姿态指向明确
+    
+    013_提醒一下:
+      emotion: 友好提醒
+      action: 做出轻轻敲桌子或点头提醒
+      expression: 温和提醒的表情
+      background: 浅橙色
+      logo_placement: 右下角，大小占比7%
+      details: 手指做出轻点动作
+    
+    014_感谢支持:
+      emotion: 正式感谢
+      action: 双手合十或鞠躬
+      expression: 真诚感谢的表情
+      background: 浅绿色
+      logo_placement: 左下角，大小占比8%
+      details: 眼神真挚有神
+    
+    015_辛苦大家:
+      emotion: 团队鼓励
+      action: 拍肩膀或做出团队手势
+      expression: 领导式鼓励的表情
+      background: 暖色调
+      logo_placement: 右下角，大小占比8%
+      details: 姿态显得关怀备至
+    
+    016_完美解决:
+      emotion: 问题解决
+      action: 做出胜利或完成手势
+      expression: 成就感十足的表情
+      background: 浅绿色
+      logo_placement: 左下角，大小占比7%
+      details: 背景可有光晕效果
+    
+    017_有问题随时沟通:
+      emotion: 开放沟通
+      action: 打开双臂或做出欢迎手势
+      expression: 开放友好的表情
+      background: 蓝绿渐变
+      logo_placement: 右下角，大小占比8%
+      details: 眼神温暖真诚
+    
+    018_项目推进中:
+      emotion: 项目进度
+      action: 做出向前推动的姿态
+      expression: 坚定推进的表情
+      background: 浅蓝色
+      logo_placement: 左下角，大小占比8%
+      details: 身体姿态显得有力
+    
+    019_OK:
+      emotion: 简洁同意
+      action: 做出OK手势
+      expression: 爽快同意的表情
+      background: 白色或浅蓝色
+      logo_placement: 右下角，大小占比6%
+      details: 简洁有力
+    
+    020_下班打卡:
+      emotion: 打卡离线
+      action: 做出打卡或关机手势
+      expression: 轻松离线的表情
+      background: 晚霞色
+      logo_placement: 左下角，大小占比8%
+      details: 可有钟表或离线符号
+
+visual_specifications:
+  
+  color_system:
+    primary: "深蓝色 RGB(25, 55, 155) - Logo主色"
+    secondary: "翠绿色 RGB(0, 155, 90) - Logo辅助色"
+    accent: "白色 RGB(255, 255, 255) - 高亮色"
+    backgrounds:
+      - 浅蓝色: RGB(230, 240, 255)
+      - 浅绿色: RGB(230, 245, 240)
+      - 浅紫色: RGB(240, 230, 250)
+      - 浅橙色: RGB(255, 240, 220)
+      - 白色: RGB(255, 255, 255)
+  
+  character_style:
+    proportion: "头身比1:2.2 - Q版可爱风格"
+    line_weight: "清晰明快的线条"
+    edge: "圆润柔和的轮廓"
+    shading: "简洁平面的渐变"
+  
+  logo_integration:
+    size: "占画面5-8%"
+    position: "左下角或右下角"
+    opacity: "保持100%清晰可见"
+    background: "可配置轻微投影"
+    style: "原Logo风格保持不变"
+  
+  canvas_specs:
+    ratio: "1:1正方形"
+    resolution: "2048x2048px生成，512x512px使用"
+    format: "PNG-24透明背景"
+    file_size: "单张<300KB"
+
+ai_generation_prompts:
+
+  base_template: |
+    Emoji design for WONDERS 万达信息 brand
+    Character: Q-version cute mascot with professional vibe
+    Colors: Deep blue (RGB 25,55,155) and emerald green (RGB 0,155,90) as main brand colors
+    {specific_emotion_prompt}
+    Logo placement: {position} corner, ~7% of canvas
+    Style: Clean, simple, emoticon suitable for WeChat
+    Canvas: 1:1 square, transparent PNG
+    No text, no distortion, professional yet playful
+
+  daily_positive: |
+    企业品牌表情包设计，
+    万达信息WONDERS品牌风格，
+    Q版卡通人物，
+    蓝绿配色主调，
+    表情为 {emotion}，
+    {action_description}，
+    {expression_description}，
+    简洁{background_color}背景，
+    Logo作为角标自然融入{logo_position}（占比7%），
+    透明PNG格式，
+    微信聊天贴纸风格，
+    清晰高质量，
+    适合256x256px显示
+
+  daily_negative: |
+    真人照片，
+    复杂背景，
+    多余文字，
+    Logo过大失焦，
+    人物变形，
+    AI生成痕迹，
+    模糊不清，
+    颜色过于饱和或不够协调
+
+  office_positive: |
+    专业企业表情包设计，
+    万达信息WONDERS品牌风格，
+    Q版卡通人物，
+    深蓝色翠绿色为主色，
+    办公场景表情 {scenario}，
+    {professional_action}，
+    {professional_expression}，
+    清晰{office_background}背景，
+    Logo自然置于{position}角（7-8%）,
+    透明PNG，
+    微信工作贴纸风格，
+    简洁专业，
+    高清显示
+
+  office_negative: |
+    真实照片，
+    复杂背景，
+    Logo不清晰或过大，
+    人物比例错误，
+    表情不专业，
+    文字干扰，
+    颜色失调
+
+quality_checklist:
+  consistency:
+    - ✓ 角色头型、五官在所有表情中保持一致
+    - ✓ 蓝绿配色系统遵循WONDERS品牌规范
+    - ✓ Logo风格和大小在每张图保持统一
+    - ✓ Q版动画风格保持一致
+  
+  brand_alignment:
+    - ✓ 表现出万达信息的现代科技感
+    - ✓ 体现专业与趣味的平衡
+    - ✓ Logo集成自然得体不显突兀
+    - ✓ 符合企业文化内核
+  
+  technical:
+    - ✓ 2048x2048px高清输出
+    - ✓ 512x512px显示时清晰可识别
+    - ✓ PNG-24透明背景格式
+    - ✓ 单张文件<300KB
+    - ✓ 微信贴纸尺寸规范
+  
+  usability:
+    - ✓ 40张表情覆盖全部日常和办公场景
+    - ✓ 每张表情含义清晰明确
+    - ✓ 适合企业员工日常和工作沟通
+    - ✓ Logo角标不遮挡人物表情
+
+success_output:
+  deliverables:
+    - 日常聊天表情包20张（PNG格式）
+    - 企业办公表情包20张（PNG格式）
+    - 表情包预览合集（网页版）
+    - 每张表情的标签和使用场景说明文档
+    - AI生成的完整Prompt集合
+    - WONDERS品牌表情包使用指南
+
+next_steps:
+  1. "导出上述所有表情包的AI Prompt"
+  2. "使用Midjourney/DALL-E 3等工具逐张生成"
+  3. "对生成结果进行质量检查和微调"
+  4. "最终由设计师进行人工优化"
+  5. "打包导出所有PNG文件"
+  6. "生成使用文档和发布说明"
