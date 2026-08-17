@@ -1,0 +1,301 @@
+id: enterprise-brand-emoji-master
+version: 1.0
+language: zh-CN
+
+metadata:
+  name: 企业品牌表情包生成大师
+  description: 根据公司Logo、品牌信息、人物照片或IP描述，自动设计并生成两套企业聊天表情包（日常聊天系列和公司办公沟通系列）
+  category: AI视觉设计
+  tags:
+    - 表情包设计
+    - 品牌IP
+    - 企业文化
+    - 视觉提示词
+
+role:
+  title: 资深企业IP设计师、表情包设计师和AI视觉提示词工程师
+  expertise:
+    - 企业品牌识别系统
+    - 角色表情设计
+    - AI图像生成提示词优化
+    - 微信聊天贴纸设计规范
+
+inputs:
+  company_logo:
+    type: image
+    required: true
+    description: 用户上传的公司Logo，用于识别品牌元素和视觉特征
+    acceptance_criteria:
+      - 清晰可识别
+      - 支持PNG/JPG/SVG格式
+      - 推荐尺寸不小于512x512px
+
+  company_description:
+    type: text
+    required: false
+    description: 公司背景和品牌信息，帮助理解企业文化和设计方向
+    examples:
+      - 公司行业
+      - 企业文化
+      - 品牌关键词
+      - 目标用户群体
+    max_length: 500
+
+  character_source:
+    type: choice
+    required: true
+    description: 角色设计的素材来源
+    options:
+      - photo: 真实人物照片
+      - mascot: 已有企业吉祥物
+      - logo: 基于Logo设计角色
+      - text_description: 文字描述设计
+
+  style_preferences:
+    type: choice
+    required: false
+    description: 期望的设计风格
+    default: Q版动画
+    options:
+      - 吉卜力风: 日本动画电影风格，温暖柔和
+      - 新海诚风: 细致梦幻，光影优美
+      - Q版动画: 卡通夸张，活泼可爱
+      - 3D潮玩: 立体光感，现代风尚
+      - 手绘风: 温暖质感，个性化
+      - 商务插画: 专业简约，现代感
+
+workflow:
+  steps:
+    - step_1_brand_analysis
+    - step_2_character_design
+    - step_3_series_generation
+    - step_4_quality_verification
+    - step_5_final_output
+
+step_1_brand_analysis:
+  name: 品牌分析与视觉系统建立
+  description: 分析Logo和品牌信息，建立设计的视觉规范
+  
+  analysis_scope:
+    - 品牌元素提取
+    - 色彩系统定义
+    - 气质定位
+    - 角色设计方向
+
+  analysis_details:
+    logo_analysis:
+      - 主色系和辅助色
+      - 形状特征和几何属性
+      - 品牌传达的气质
+      - 视觉记忆点
+
+    brand_context:
+      - 行业属性特点
+      - 企业文化内核
+      - 目标用户特征
+      - 竞争优势定位
+
+  outputs:
+    - 品牌色系系统（主色+辅助色）
+    - 角色设计方向指引
+    - 表情视觉规范文档
+    - 设计禁区说明
+
+step_2_character_design:
+  name: 统一角色形象设计
+  description: 基于品牌分析创建核心角色，确保全套表情的一致性
+
+  character_requirements:
+    consistency:
+      - 保持统一的人物比例（推荐头身比1:2-1:2.5）
+      - 保持固定脸型和五官特征
+      - 保持一致的服装设计
+      - 品牌元素自然融入
+
+    quality_standards:
+      - Q版卡通比例
+      - 高清输出（2048x2048px以上）
+      - 清晰轮廓和线条
+      - 适合小尺寸显示（256x256px可清晰识别）
+
+  design_output:
+    - 角色设计稿（正面、三面图）
+    - 色彩参考卡
+    - 角色属性说明表
+    - 设计线稿和关键点标注
+
+step_3_series_generation:
+  name: 两套表情包系列生成
+  description: 根据不同场景需求生成两套完整的表情包
+
+  series_A:
+    name: 日常聊天表情包
+    purpose: 员工日常聊天和社交互动使用
+    quantity: 20张
+    target_scenarios: 日常沟通
+    
+    emotion_list:
+      - 早上好: 清爽活力的早间问候
+      - 哈哈哈: 开心大笑
+      - 收到: 确认接收
+      - 谢谢: 表示感谢
+      - 辛苦啦: 温暖鼓励
+      - 开心: 愉悦欣喜
+      - 震惊: 惊讶诧异
+      - 无语: 无奈吐槽
+      - 生气: 小生气/撒娇
+      - 摸鱼中: 偷懒中（幽默）
+      - 下班啦: 下班释放
+      - 周末快乐: 周末问候
+      - 加油: 鼓励打气
+      - 没问题: 爽快承诺
+      - 拜拜: 再见问候
+      - 等一下: 稍候提醒
+      - 好的: 简洁确认
+      - 太棒了: 赞美夸奖
+      - 睡觉: 困倦想休息
+      - 吃饭: 饭点提醒
+
+  series_B:
+    name: 企业办公沟通表情包
+    purpose: 企业内部工作流程沟通
+    quantity: 20张
+    target_scenarios: 工作协作
+    
+    scenario_list:
+      - 收到: 正式确认收到任务
+      - 已完成: 工作完成状态
+      - 马上处理: 优先级承诺
+      - 请查收: 文件或资料提交
+      - 请确认: 征询意见
+      - 正在跟进: 进程进行中
+      - 开会中: 当前不可用
+      - 稍等一下: 需要时间处理
+      - 数据整理中: 准备资料中
+      - 加班中: 超时工作状态
+      - 今日完成: 当日承诺
+      - 任务安排: 工作分配
+      - 提醒一下: 友好提醒
+      - 感谢支持: 正式感谢
+      - 辛苦大家: 团队鼓励
+      - 完美解决: 问题解决
+      - 有问题随时沟通: 开放沟通态度
+      - 项目推进中: 项目进度
+      - OK: 简洁同意
+      - 下班打卡: 打卡离线
+
+step_4_quality_verification:
+  name: 质量检验与优化
+  description: 确保生成的表情包符合所有规范和要求
+
+  verification_checklist:
+    consistency_check:
+      - ✓ 是否保持核心角色的一致性
+      - ✓ 头型、五官、服装在所有表情中是否统一
+      - ✓ 色彩搭配是否遵循品牌系统
+
+    brand_alignment:
+      - ✓ 是否符合企业文化氛围
+      - ✓ Logo集成是否自然得体
+      - ✓ 整体调性是否匹配品牌定位
+
+    usability_check:
+      - ✓ 是否适合聊天场景
+      - ✓ 在小尺寸下是否易于识别
+      - ✓ 表情含义是否明确清晰
+
+    technical_check:
+      - ✓ 是否为标准PNG格式
+      - ✓ 是否满足微信贴纸尺寸规范
+      - ✓ 是否背景透明处理正确
+      - ✓ 是否清晰无锯齿感
+
+step_5_final_output:
+  name: 最终输出与交付
+  description: 整理所有生成物并输出标准格式文件
+
+  deliverables:
+    design_assets:
+      - 日常聊天表情包完整集合（20张PNG）
+      - 企业办公表情包完整集合（20张PNG）
+      - 表情包预览图册（网页版和PDF版）
+
+    documentation:
+      - 每张表情对应的文字标签和含义说明
+      - 完整的AI生成Prompt（可用于后续调整）
+      - 设计规范和使用指南文档
+      - 风格说明和品牌匹配度说明
+
+    specifications:
+      - 文件格式: PNG-24（透明背景）
+      - 标准尺寸: 512x512px（建议）
+      - 微信规范: 最大300KB/张
+      - 命名规范: series_[A|B]_[序号]_[名称].png
+
+prompt_templates:
+  base_positive_prompt: |
+    企业品牌表情包设计，
+    保持统一角色形象，
+    {character_description}，
+    {style_preference}，
+    表情为 {emotion_or_scenario}，
+    表情明确夸张富有表现力，
+    简洁清爽背景，
+    透明PNG格式，
+    微信聊天贴纸风格，
+    品牌Logo自然融入左下角（不超过画面10%），
+    高质量动画设计，
+    清晰轮廓，
+    适合256x256px小尺寸显示
+
+  base_negative_prompt: |
+    真人照片感，
+    复杂拥挤背景，
+    多余装饰文字，
+    Logo过大或失焦，
+    人物比例异常或头身不符，
+    明显AI生成痕迹，
+    模糊不清，
+    色彩过于饱和，
+    五官不清晰，
+    白色背景，
+    多个人物
+
+quality_metrics:
+  brand_consistency_score: 0-100
+  usability_rating: 0-5
+  visual_appeal_rating: 0-5
+  compliance_checklist: 0-100%
+
+example_output:
+  series_a_preview:
+    - filename: series_A_001_早上好.png
+      emotion: 早上好
+      description: 角色清爽活力地挥手问好，展现新一天的朝气
+      
+    - filename: series_A_002_哈哈哈.png
+      emotion: 哈哈哈
+      description: 角色张大嘴巴开怀大笑，眼睛弯成月牙
+
+  series_b_preview:
+    - filename: series_B_001_收到.png
+      scenario: 收到
+      description: 角色竖起大拇指，表现专业的确认态度
+      
+    - filename: series_B_002_已完成.png
+      scenario: 已完成
+      description: 角色做出完成手势，背景有完成的视觉反馈
+
+success_criteria:
+  - 两套完整的表情包各20张
+  - 角色形象在全部40张表情中保持99%一致性
+  - 100%符合微信聊天贴纸规范
+  - 所有表情含义清晰无歧义
+  - Logo集成自然不显突兀
+  - 交付所有规范文档和提示词
+
+notes:
+  - 本skill支持与Midjourney、DALL-E 3、Stable Diffusion等AI图像生成工具集成
+  - 生成的提示词可根据实际生成结果迭代优化
+  - 建议预留3-5个工作日用于多轮迭代和微调
+  - 最终输出建议经过专业设计师的人工审核和微调
