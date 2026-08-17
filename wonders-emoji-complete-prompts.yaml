@@ -1,0 +1,643 @@
+id: wonders-emoji-prompts
+version: 1.0
+language: zh-CN
+
+metadata:
+  name: 万达信息表情包 - 完整AI生成Prompt清单
+  brand: WONDERS 万达信息
+  total_emojis: 40
+  description: 包含40张表情包的完整Midjourney/DALL-E 3生成提示词
+  
+base_settings: |
+  Canvas: 2048x2048px, 1:1 square ratio
+  Format: PNG-24 with transparent background
+  Style: Q-version cute emoji, professional yet playful
+  Colors: Deep blue (RGB 25,55,155) and emerald green (RGB 0,155,90)
+  Logo: WONDERS brand mark in corner, 7-8% of canvas
+  Quality: High detail, clear outline, suitable for 512px display
+
+series_A_daily_chat:
+  
+  emoji_001:
+    name: 早上好
+    positive_prompt: |
+      Q-version cute mascot character, professional style
+      Waving hand in greeting gesture, bright smile
+      Crescent-shaped eyes, cheerful expression
+      Deep blue and emerald green brand colors
+      Light blue or white background
+      WONDERS logo placed in right corner (8% size)
+      Morning freshness feeling, energetic vibe
+      Clear outline, transparent PNG
+      High quality emoji for WeChat sticker
+    negative_prompt: |
+      Real photo, complex background, extra text, oversized logo, distorted face, AI artifacts, blurry, oversaturated colors
+
+  emoji_002:
+    name: 哈哈哈
+    positive_prompt: |
+      Q-version cute character laughing heartily
+      Wide open mouth showing joy, eyes squeezed into crescent lines
+      Both hands raised or patting legs
+      Light green or beige background with happy aura
+      WONDERS logo in left corner (7% size)
+      Playful and hilarious expression, bright energy
+      Clear outline, transparent background
+      Professional emoji design
+    negative_prompt: |
+      Real photo, complex background, oversized logo, distorted proportions, blurry, unfriendly, artificial feel
+
+  emoji_003:
+    name: 收到
+    positive_prompt: |
+      Professional Q-version character with confident posture
+      Thumbs up or salute gesture, assertive stance
+      Serious and determined expression, nodding
+      Light blue background with professional feel
+      Sparkling eyes showing readiness
+      WONDERS logo in right corner (8% size)
+      Clear action, transparent PNG
+      Corporate communication style
+    negative_prompt: |
+      Casual pose, unclear gesture, oversized logo, distorted face, blurry, unprofessional look
+
+  emoji_004:
+    name: 谢谢
+    positive_prompt: |
+      Q-version character with grateful expression
+      Hands together in gratitude gesture or bowing posture
+      Warm and sincere smile, genuine appreciation
+      Light pink or white background
+      Slightly blushed cheeks, tender eyes
+      WONDERS logo in center-bottom (6% size)
+      Heartfelt emotion, transparent PNG
+      Professional gratitude style
+    negative_prompt: |
+      Insincere expression, complex background, oversized logo, distorted posture, artificial feel
+
+  emoji_005:
+    name: 辛苦啦
+    positive_prompt: |
+      Q-version character with encouraging gesture
+      Thumbs up or salute pose showing respect
+      Warm and appreciative expression, gentle eyes
+      Orange-yellow gradient background
+      Professional encouragement vibe
+      WONDERS logo in left corner (8% size)
+      Supportive emotion, transparent PNG
+      Corporate appreciation style
+    negative_prompt: |
+      Insincere pose, complex background, oversized logo, blurry, cold expression
+
+  emoji_006:
+    name: 开心
+    positive_prompt: |
+      Q-version character with pure joy expression
+      Arms wide open or jumping pose, dynamic stance
+      Bright smile with shining eyes, sparkling aura
+      Colorful gradient background with light effects
+      Playful and energetic mood
+      WONDERS logo in right corner (7% size)
+      Happy essence, transparent PNG
+      Cheerful professional style
+    negative_prompt: |
+      Forced smile, plain background, oversized logo, distorted posture, artificial joy
+
+  emoji_007:
+    name: 震惊
+    positive_prompt: |
+      Q-version character with shocked expression
+      Mouth wide open in surprise, hand on cheek
+      Round eyes, raised eyebrows showing astonishment
+      Light purple background
+      Genuine surprise emotion captured
+      WONDERS logo in left corner (8% size)
+      Surprised pose, transparent PNG
+      Professional shock expression
+    negative_prompt: |
+      Subtle expression, complex background, oversized logo, blurry, unclear surprise
+
+  emoji_008:
+    name: 无语
+    positive_prompt: |
+      Q-version character with helpless expression
+      Rolling eyes or hand supporting chin in resignation
+      Subtle frustrated smile, slight downturned mouth
+      Gray or cool-toned background
+      Witty helplessness mood
+      WONDERS logo in right corner (7% size)
+      Sarcastic emotion, transparent PNG
+      Professional resigned style
+    negative_prompt: |
+      Happy expression, warm background, oversized logo, unclear emotion, artificial
+
+  emoji_009:
+    name: 生气
+    positive_prompt: |
+      Q-version character with cute petulance
+      Puffed cheeks or hands on hips, stubborn posture
+      Pouting expression with coquettish feeling
+      Light red background
+      Playfully angry, spoiled mood
+      Eyes with teasing glint
+      WONDERS logo in left corner (8% size)
+      Cute tantrum, transparent PNG
+      Professional mock anger
+    negative_prompt: |
+      Genuinely angry, serious expression, complex background, oversized logo, unfriendly
+
+  emoji_010:
+    name: 摸鱼中
+    positive_prompt: |
+      Q-version character in relaxed office setting
+      Leaning on chair or lazy posture, casual stance
+      Cunning smile, relaxed eyes
+      Light blue office-themed background
+      Playful laziness vibe, humorous mood
+      Office environment elements optional
+      WONDERS logo in right corner (7% size)
+      Playful lazy feeling, transparent PNG
+      Professional humor style
+    negative_prompt: |
+      Serious office pose, complex background, oversized logo, unfriendly, artificial
+
+  emoji_011:
+    name: 下班啦
+    positive_prompt: |
+      Q-version character celebrating end of work
+      Arms raised in victory or joy, enthusiastic pose
+      Excited happy smile, cheerful expression
+      Evening or sunset warm-toned background
+      Festive and liberating mood
+      Optional floating papers or balloon elements
+      WONDERS logo in left corner (8% size)
+      Freedom celebration, transparent PNG
+      Professional relief style
+    negative_prompt: |
+      Work-focused pose, serious expression, cool background, oversized logo, artificial
+
+  emoji_012:
+    name: 周末快乐
+    positive_prompt: |
+      Q-version character in relaxation pose
+      Dancing or stretching gesture, carefree posture
+      Relaxed happy expression, sparkling eyes
+      Rainbow gradient or vacation-themed background
+      Weekend joy and anticipation mood
+      Bright and colorful atmosphere
+      WONDERS logo in right corner (7% size)
+      Holiday excitement, transparent PNG
+      Professional vacation style
+    negative_prompt: |
+      Work-focused pose, serious expression, gray background, oversized logo, artificial
+
+  emoji_013:
+    name: 加油
+    positive_prompt: |
+      Q-version character in encouraging pose
+      Clenched fist or victory gesture, determined stance
+      Confident and motivating expression, upturned mouth
+      Light golden-yellow background
+      Supportive and energetic mood
+      Solid determined eyes
+      WONDERS logo in left corner (8% size)
+      Motivational cheer, transparent PNG
+      Professional encouragement style
+    negative_prompt: |
+      Casual pose, unsure expression, complex background, oversized logo, weak gesture
+
+  emoji_014:
+    name: 没问题
+    positive_prompt: |
+      Q-version character with confident assurance
+      Patting chest or making OK gesture, proud stance
+      Confident and trustworthy expression
+      Light green background with professional feel
+      Self-assured and capable mood
+      Determined and assured eyes
+      WONDERS logo in right corner (8% size)
+      Confident promise, transparent PNG
+      Professional competence style
+    negative_prompt: |
+      Uncertain expression, complex background, oversized logo, weak gesture, artificial
+
+  emoji_015:
+    name: 拜拜
+    positive_prompt: |
+      Q-version character waving goodbye
+      Hand waving in farewell gesture, warm smile
+      Friendly goodbye expression, tender eyes
+      White or light blue background
+      Warm and affectionate farewell mood
+      Clear waving motion captured
+      WONDERS logo in left corner (7% size)
+      Farewell greeting, transparent PNG
+      Professional goodbye style
+    negative_prompt: |
+      Cold expression, unclear gesture, oversized logo, complex background, artificial
+
+  emoji_016:
+    name: 等一下
+    positive_prompt: |
+      Q-version character making wait gesture
+      One hand raised in "hold on" gesture, indicating pause
+      Suggesting please wait expression
+      Light yellow background
+      Momentary pause mood
+      Clear stop gesture with one hand
+      WONDERS logo in right corner (8% size)
+      Pause indicator, transparent PNG
+      Professional hold-on style
+    negative_prompt: |
+      Unclear gesture, urgent expression, complex background, oversized logo, artificial
+
+  emoji_017:
+    name: 好的
+    positive_prompt: |
+      Q-version character with simple acknowledgment
+      Gentle nod or subtle agreement gesture
+      Friendly confirmation smile, warm expression
+      White background, minimalist style
+      Clear and concise acknowledgment mood
+      Professional affirmative feeling
+      WONDERS logo in left corner (6% size)
+      Simple agreement, transparent PNG
+      Minimal professional style
+    negative_prompt: |
+      Elaborate pose, complex background, oversized logo, uncertain expression, artificial
+
+  emoji_018:
+    name: 太棒了
+    positive_prompt: |
+      Q-version character with enthusiastic praise
+      Thumbs up or clapping gesture, celebratory pose
+      Genuine admiration expression, sparkling eyes
+      Light purple or pink background
+      Sincere appreciation mood
+      Shining eyes effect
+      WONDERS logo in right corner (7% size)
+      Praise expression, transparent PNG
+      Professional compliment style
+    negative_prompt: |
+      Sarcastic expression, complex background, oversized logo, dull eyes, artificial
+
+  emoji_019:
+    name: 睡觉
+    positive_prompt: |
+      Q-version character expressing tiredness
+      Yawning or sleeping posture, drowsy expression
+      Powerless sleepy look, closed eyes
+      Deep blue or night-time background
+      Tired mood with zzz floating elements optional
+      Exhausted feeling captured
+      WONDERS logo in left corner (8% size)
+      Sleep indicator, transparent PNG
+      Professional fatigue style
+    negative_prompt: |
+      Alert expression, bright background, oversized logo, artificial sleep, blurry
+
+  emoji_020:
+    name: 吃饭
+    positive_prompt: |
+      Q-version character anticipating food
+      Holding chopsticks or using utensils posture
+      Eager anticipation expression for meal
+      Orange-yellow or warm food-themed background
+      Appetite and desire mood
+      Optional food elements in background
+      WONDERS logo in right corner (7% size)
+      Meal time indicator, transparent PNG
+      Professional food style
+    negative_prompt: |
+      Not hungry expression, complex background, oversized logo, artificial appetite, blurry
+
+series_B_office_communication:
+
+  emoji_001:
+    name: 收到
+    positive_prompt: |
+      Professional Q-version character with formal confirmation
+      Salute or thumbs up gesture, professional stance
+      Determined confirmation expression
+      Light blue professional background
+      Official confirmation mood
+      Professional and confident eyes
+      WONDERS logo in right corner (8% size)
+      Task receipt acknowledgment, transparent PNG
+      Corporate confirmation style
+    negative_prompt: |
+      Casual expression, uncertain gesture, oversized logo, complex background, artificial
+
+  emoji_002:
+    name: 已完成
+    positive_prompt: |
+      Q-version character showing task completion
+      Making checkmark or completion gesture
+      Satisfied completion expression
+      Light green background with positive feel
+      Achievement and fulfillment mood
+      Background can include ✓ symbol decoration
+      WONDERS logo in left corner (8% size)
+      Completion indicator, transparent PNG
+      Professional completion style
+    negative_prompt: |
+      Incomplete expression, uncertain gesture, oversized logo, complex background, artificial
+
+  emoji_003:
+    name: 马上处理
+    positive_prompt: |
+      Q-version character in rushing posture
+      Running or charging forward gesture
+      Urgent professional expression, determined look
+      Light orange background with dynamic feel
+      Immediate action priority mood
+      Dynamic body language and motion
+      WONDERS logo in right corner (7% size)
+      Urgent processing indicator, transparent PNG
+      Professional priority style
+    negative_prompt: |
+      Slow pose, relaxed expression, oversized logo, complex background, artificial
+
+  emoji_004:
+    name: 请查收
+    positive_prompt: |
+      Q-version character submitting materials
+      Handing over document or making submission gesture
+      Anticipating feedback expression, hopeful look
+      Light blue background
+      Material submission mood
+      Can include document or email icon
+      WONDERS logo in left corner (8% size)
+      File submission indicator, transparent PNG
+      Professional submission style
+    negative_prompt: |
+      Holding back gesture, uncertain expression, oversized logo, complex background, artificial
+
+  emoji_005:
+    name: 请确认
+    positive_prompt: |
+      Q-version character in inquiry pose
+      Making questioning or thinking gesture
+      Serious waiting expression, attentive look
+      Light purple background
+      Confirmation request mood
+      Finger lightly tapping chin in thought pose
+      WONDERS logo in right corner (8% size)
+      Confirmation request indicator, transparent PNG
+      Professional inquiry style
+    negative_prompt: |
+      Dismissive gesture, uncertain expression, oversized logo, complex background, artificial
+
+  emoji_006:
+    name: 正在跟进
+    positive_prompt: |
+      Q-version character in focused pursuit pose
+      Making follow-up or tracking gesture
+      Concentrated focused expression, attentive eyes
+      Light green background with progressive feel
+      Active progression tracking mood
+      Professional and determined gaze
+      WONDERS logo in left corner (7% size)
+      Progress tracking indicator, transparent PNG
+      Professional follow-up style
+    negative_prompt: |
+      Distracted expression, unclear gesture, oversized logo, complex background, artificial
+
+  emoji_007:
+    name: 开会中
+    positive_prompt: |
+      Q-version character in serious meeting mode
+      Making silence or quiet gesture
+      Focused meeting concentration expression
+      Deep blue professional background
+      Meeting participation mood
+      Can include meeting room scene elements
+      WONDERS logo in right corner (8% size)
+      Meeting in progress indicator, transparent PNG
+      Professional meeting style
+    negative_prompt: |
+      Casual expression, talkative pose, oversized logo, bright background, artificial
+
+  emoji_008:
+    name: 稍等一下
+    positive_prompt: |
+      Q-version character in busy but friendly mode
+      Making wait gesture or pause signal
+      Busy but courteous expression
+      Light yellow background
+      Temporary pause mood
+      One hand making clear stop gesture
+      WONDERS logo in left corner (7% size)
+      Temporary wait indicator, transparent PNG
+      Professional pause style
+    negative_prompt: |
+      Dismissive gesture, rude expression, oversized logo, complex background, artificial
+
+  emoji_009:
+    name: 数据整理中
+    positive_prompt: |
+      Q-version character organizing materials
+      Making data arrangement posture
+      Focused and invested expression
+      Light blue background with professional feel
+      Preparation and organization mood
+      Can include data or spreadsheet elements
+      WONDERS logo in right corner (8% size)
+      Data preparation indicator, transparent PNG
+      Professional organization style
+    negative_prompt: |
+      Careless expression, unclear gesture, oversized logo, complex background, artificial
+
+  emoji_010:
+    name: 加班中
+    positive_prompt: |
+      Q-version character in overtime work mode
+      Leaning on desk or tired posture, yawning
+      Exhausted but persisting expression
+      Late night deep blue background
+      Overtime work mood
+      Can include night work office scene
+      WONDERS logo in left corner (8% size)
+      Overtime work indicator, transparent PNG
+      Professional overtime style
+    negative_prompt: |
+      Daytime scene, rested expression, oversized logo, bright background, artificial
+
+  emoji_011:
+    name: 今日完成
+    positive_prompt: |
+      Q-version character crossing finish line
+      Making completion or victory gesture
+      Task completion satisfaction expression
+      Golden-yellow background with achievement feel
+      Daily completion mood
+      Sparkling and glowing eyes effect
+      WONDERS logo in right corner (7% size)
+      Daily completion indicator, transparent PNG
+      Professional achievement style
+    negative_prompt: |
+      Incomplete expression, uncertain gesture, oversized logo, dull colors, artificial
+
+  emoji_012:
+    name: 任务安排
+    positive_prompt: |
+      Q-version character in leadership mode
+      Making assignment or directing gesture
+      Professional leadership expression
+      Light blue background with command feel
+      Task allocation mood
+      Clear and purposeful stance
+      WONDERS logo in left corner (8% size)
+      Task assignment indicator, transparent PNG
+      Professional delegation style
+    negative_prompt: |
+      Uncertain pose, unclear gesture, oversized logo, complex background, artificial
+
+  emoji_013:
+    name: 提醒一下
+    positive_prompt: |
+      Q-version character in friendly reminder mode
+      Making gentle tap or light nudge gesture
+      Warm reminder expression
+      Light orange background
+      Friendly reminder mood
+      Light finger tapping gesture captured
+      WONDERS logo in right corner (7% size)
+      Friendly reminder indicator, transparent PNG
+      Professional reminder style
+    negative_prompt: |
+      Harsh tone, rude gesture, oversized logo, complex background, artificial
+
+  emoji_014:
+    name: 感谢支持
+    positive_prompt: |
+      Q-version character expressing formal gratitude
+      Hands together or bowing gesture, respectful pose
+      Sincere appreciation expression
+      Light green background with warm feel
+      Formal appreciation mood
+      Sincere and genuine eyes
+      WONDERS logo in left corner (8% size)
+      Gratitude expression, transparent PNG
+      Professional appreciation style
+    negative_prompt: |
+      Insincere expression, unclear gesture, oversized logo, cold background, artificial
+
+  emoji_015:
+    name: 辛苦大家
+    positive_prompt: |
+      Q-version character in team encouragement mode
+      Patting shoulder or making team gesture
+      Leadership encouragement expression, caring look
+      Warm and supportive background
+      Team motivation mood
+      Caring and attentive posture
+      WONDERS logo in right corner (8% size)
+      Team encouragement indicator, transparent PNG
+      Professional team spirit style
+    negative_prompt: |
+      Distant expression, unclear gesture, oversized logo, cold background, artificial
+
+  emoji_016:
+    name: 完美解决
+    positive_prompt: |
+      Q-version character celebrating problem resolution
+      Making victory or completion gesture
+      Accomplished satisfaction expression
+      Light green background with positive feel
+      Problem solved mood
+      Background can include light halo effect
+      WONDERS logo in left corner (7% size)
+      Solution achievement indicator, transparent PNG
+      Professional resolution style
+    negative_prompt: |
+      Uncertain expression, unclear gesture, oversized logo, complex background, artificial
+
+  emoji_017:
+    name: 有问题随时沟通
+    positive_prompt: |
+      Q-version character in open communication mode
+      Making welcoming or open arms gesture
+      Open and friendly expression
+      Blue-green gradient background
+      Open communication mood
+      Warm and genuine eyes
+      WONDERS logo in right corner (8% size)
+      Open communication indicator, transparent PNG
+      Professional openness style
+    negative_prompt: |
+      Closed off expression, crossed arms, oversized logo, cold background, artificial
+
+  emoji_018:
+    name: 项目推进中
+    positive_prompt: |
+      Q-version character in active project mode
+      Making forward pushing gesture
+      Determined project progression expression
+      Light blue background with momentum feel
+      Project advancement mood
+      Powerful and determined body language
+      WONDERS logo in left corner (8% size)
+      Project progress indicator, transparent PNG
+      Professional momentum style
+    negative_prompt: |
+      Stalled expression, backward gesture, oversized logo, complex background, artificial
+
+  emoji_019:
+    name: OK
+    positive_prompt: |
+      Q-version character making OK gesture
+      Simple and decisive agreement signal
+      Quick confirmation expression
+      White or light blue minimal background
+      Straightforward approval mood
+      Concise and powerful gesture
+      WONDERS logo in right corner (6% size)
+      Simple agreement indicator, transparent PNG
+      Minimal professional style
+    negative_prompt: |
+      Uncertain gesture, complex background, oversized logo, elaborate pose, artificial
+
+  emoji_020:
+    name: 下班打卡
+    positive_prompt: |
+      Q-version character clocking out
+      Making punch clock or offline gesture
+      Relaxed offline expression
+      Sunset or evening warm background
+      Clock-out mood
+      Can include clock or offline symbol
+      WONDERS logo in left corner (8% size)
+      Clock-out indicator, transparent PNG
+      Professional end-of-day style
+    negative_prompt: |
+      Morning scene, working expression, oversized logo, cold background, artificial
+
+generation_instructions: |
+  1. 使用 Midjourney 或 DALL-E 3 逐张生成
+  2. 将相应的 positive_prompt 复制到AI工具
+  3. 添加base_settings中的标准参数
+  4. 生成后检查：
+     - Logo是否清晰可见（占比7-8%）
+     - 表情是否准确传达含义
+     - 背景是否符合规范
+     - 文件格式是否为PNG透明背景
+  5. 对不满意的结果进行迭代调整
+  6. 所有40张完成后，统一进行质量检查
+  7. 最终导出为512x512px的PNG文件
+
+quality_check_before_export: |
+  ✓ 角色一致性检查 - 头型、五官、服装保持统一
+  ✓ Logo清晰度检查 - 占比7-8%，清晰可见
+  ✓ 表情准确性检查 - 含义明确、动作恰当
+  ✓ 背景规范检查 - 颜色符合规范
+  ✓ 文件格式检查 - PNG-24透明背景
+  ✓ 尺寸检查 - 512x512px显示清晰
+  ✓ 微信兼容性检查 - 适合贴纸使用
+
+estimated_timeline: |
+  - 单张生成时间：3-5分钟
+  - 40张完成时间：2-3小时
+  - 质量检查和微调：1-2小时
+  - 最终优化和导出：1小时
+  - 总耗时：4-6小时
